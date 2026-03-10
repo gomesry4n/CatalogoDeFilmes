@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap');
+
+body {
+  font-family: Arial;
+  background: #081a20;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.todo-list {
+  padding: 1rem;
+  min-width: 400px;
+}
+
+.title {
+  color: #dee1e3;
+  font-family: "Shadows Into Light", cursive;
+  font-size: 3rem;
+  text-align: center;
+}
+
+.form {
+  display: flex;
+  gap: 10px;
+  margin-top: 1rem;
+}
+
+.form-input {
+  padding: 0.5rem;
+}
+
+.form-button {
+  cursor: pointer;
+}
+
+.list {
+  list-style: none;
+  margin-top: 1rem;
+}
+
+.task {
+  background: #41337d4d;
+  padding: 1rem;
+  margin-top: 0.5rem;
+  color: white;
+}
+
+.status {
+  font-size: 0.7rem;
+  color: #99cfac;
+}
+
+.concluida .content {
+  text-decoration: line-through;
+}
+
+.check-button, .delete-button {
+    border: none;
+    padding: 0.4rem 0.6rem;
+    margin-top: 0.5rem;
+    margin-right: 0.3rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.8rem;
+}
+
+
+.check-button {
+    background-color: #41337d4d;
+    color: white;
+}
+
+.delete-button {
+    background-color: #41337d4d;
+    color: white;
+}
+
+.delete-button:hover, .check-button:hover {
+    background-color: #5d4bacad;
+}
